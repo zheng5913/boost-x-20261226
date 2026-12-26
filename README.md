@@ -8,7 +8,7 @@ Entry for the make.fun bounty **Boost make.fun's newest posts on X**
 (`boost-x-daily-20261225-2000`, https://make.fun/bounty/boost-x-daily-20261225-2000),
 closing 2026-12-27 04:00 CST (2026-12-26 20:00 UTC). $100 prize pool, 50 places paid.
 
-Bounty page: https://make.fun/bounty/boost-x-daily-20261225-2000
+Bounty page: [Boost make.fun newest posts on X](https://make.fun/bounty/boost-x-daily-20261225-2000)
 
 ## The entry
 
